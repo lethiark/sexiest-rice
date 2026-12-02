@@ -1,5 +1,5 @@
-# to access this just type nano (nvim or whatever you use, it should look like this)
-# " nano ~/.config/images/void.txt "  (and this is for the fastefetch, so just copy
+# to access this just type nano (nvim or whatever you use, mine looks like this)
+# " nano ~/.config/images/void.txt " (but it can also just be void.txt, and this is for the fastefetch, so just copy
 # the following ascii!)
 
       _______
